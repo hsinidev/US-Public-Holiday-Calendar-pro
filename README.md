@@ -11,7 +11,7 @@
   </p>
 
   <p align="center">
-    <a href="https://HolidayCalendar.doodax.com" target="_blank"><strong>🚀 LIVE DEMO</strong></a>
+    <a href="https://doodax.com/tools/us-holiday/index.html" target="_blank"><strong>🚀 LIVE DEMO</strong></a>
     <br/>
     <br/>
     <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
